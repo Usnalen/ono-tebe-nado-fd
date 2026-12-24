@@ -1,0 +1,30 @@
+{
+  "name": "ono-tebe-nado-fd",
+  "version": "1.0.0",
+  "description": "https://github.com/Usnalen/ono-tebe-nado-fd",
+  "homepage": "https://github.com/Usnalen/ono-tebe-nado-fd#readme",
+  "bugs": {
+    "url": "https://github.com/Usnalen/ono-tebe-nado-fd/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Usnalen/ono-tebe-nado-fd.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo 'Привет!'",
+    "check": "prettier --check './**/*.{html,css,js}'",
+    "format": "prettier --write './**/*.{html,css,js}'",
+    "lint": "stylelint \"**/*.css\"",
+    "lintfix": "stylelint \"**/*.css\" --fix",
+    "checkAll": "npm run check && npm run lint",
+    "formatAll": "npm run format && npm run lintfix"
+  },
+  "dependencies": {
+    "prettier": "^3.6.2",
+    "stylelint": "^16.25.0"
+  }
+}
